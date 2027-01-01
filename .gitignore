@@ -1,3 +1,10 @@
 .env
 __pycache__/
 *.pyc
+.venv/
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.csv
+!samples/ofertas_muestra.csv
